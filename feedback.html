@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechNova Feedback</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="banner small-banner">
+<div class="banner-content">
+<h1>Feedback</h1>
+<p>Share your experience about TechNova 2026</p>
+</div>
+</header>
+
+<nav>
+    <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="feedback.html">Feedback</a></li>
+    <li><a href="index.html#announcements">Announcements</a></li>
+    <li><a href="#contact">Contact</a></li>
+    </ul>
+    </nav>
+
+<main>
+
+<section>
+<h2>Event Feedback Form</h2>
+
+<form id="feedbackForm" novalidate>
+<label for="fbName">Student Name</label>
+<input type="text" id="fbName" placeholder="Enter your name" required>
+
+<label for="fbRegNo">Register Number</label>
+<input type="text" id="fbRegNo" placeholder="Enter register number" required>
+
+<label for="fbEvent">Event Attended</label>
+<select id="fbEvent" required>
+<option value="">Select Event</option>
+<option>Hackathon</option>
+<option>Robo Race</option>
+<option>Tech Quiz</option>
+<option>Web Design Challenge</option>
+<option>AI Project Expo</option>
+</select>
+
+<label for="fbRating">Rating</label>
+<select id="fbRating" required>
+<option value="">Select Rating</option>
+<option value="1">1 - Poor</option>
+<option value="2">2 - Average</option>
+<option value="3">3 - Good</option>
+<option value="4">4 - Very Good</option>
+<option value="5">5 - Excellent</option>
+</select>
+
+<label for="fbComments">Comments</label>
+<textarea id="fbComments" rows="5" placeholder="Enter at least 20 characters" required></textarea>
+
+<input type="submit" value="Submit Feedback">
+<input type="reset" value="Clear">
+</form>
+
+<p id="feedbackMsg"></p>
+</section>
+
+<section id="feedbackSummaryBox">
+<h2>Feedback Summary</h2>
+<div id="feedbackSummary">
+<p>No feedback submitted yet.</p>
+</div>
+
+<div class="count-box">
+Average Rating: <span id="averageRating">0</span> / 5
+</div>
+</section>
+
+</main>
+
+<footer id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: amritablrtechnova2026@college.edu</p>
+    <p>Phone: +91 8618626950</p>
+    <p>Venue: Amrita Vishwa Vidyapeetham Bengaluru</p>
+    <p>&copy; 2026 TechNova Fest</p>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
